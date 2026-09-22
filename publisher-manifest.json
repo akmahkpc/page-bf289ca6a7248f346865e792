@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "7cb595be8eb5c5dd869b429d",
+  "owner": "akmahkpc",
+  "repo": "page-bf289ca6a7248f346865e792",
+  "title": "stconnect",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "bf289ca6a7248f346865e792",
+      "a": "stconnect",
+      "b": "2027官方最新地址导航",
+      "entity": "stconnect",
+      "brand": "stconnect",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "27eb9edf757436a484afeb49ef8dfd0c414dac9547d15e6cd5607757d4da8c7e",
+      "content": {
+        "primary_entity": "stconnect",
+        "keyword1": "stconnect",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择客户端：手机、电脑、路由器各有对应方案。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLOSING_TEXT": "选择适合的套餐，导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "配置属于你的加速方案",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档套餐，覆盖 3 台至 20 台设备同时在线，月付与年付灵活切换，适配手机、电脑与路由器等常用客户端，通过订阅导入即可使用。",
+          "AI_FEATURES_INTRO": "从流量、设备数量和订阅周期三个角度对比套餐。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、支持 3 台设备，适合单人日常浏览。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB、支持 5 台设备，含 IPLC 专线与优先工单。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB、支持 20 台设备，可定制企业路由。",
+          "AI_FEATURE_TITLE_1": "按流量选",
+          "AI_FEATURE_TITLE_2": "按设备数选",
+          "AI_FEATURE_TITLE_3": "按周期选",
+          "AI_GUIDE_INTRO": "选择服务、查看适配要求、依客户端文档配置订阅。",
+          "AI_GUIDE_TITLE": "三步配置指引",
+          "AI_HERO_INTRO": "stconnect 提供多档海外加速套餐，按设备数量与流量需求选择，支持月付或年付，满足日常浏览、流媒体与游戏加速等场景。",
+          "AI_HERO_SUBTITLE": "多档套餐适配各类设备",
+          "AI_HIGHLIGHT_1": "¥15/月起，入门门槛低",
+          "AI_HIGHLIGHT_2": "3 至 20 台设备灵活选择",
+          "AI_HIGHLIGHT_3": "年付方案省两个月费用",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版兼顾流媒体与游戏，团队版面向多设备协作。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据设备数量与每月流量需求，在基础版、旗舰版、团队版中选择一档。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_2": "查看所选套餐的设备数量、流量上限和是否包含专线节点等适配要求。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_3": "参照所用客户端的使用文档，将订阅信息导入并完成配置。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "stconnect 套餐导航",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备；团队版每月 1000GB、支持 20 台设备。按设备数量和流量需求选择即可。",
+          "AI_FAQ_ANSWER_2": "三个套餐都按自然月计费，年付方案分别为 ¥150、¥350、¥850。年付相当于用十个月价格覆盖全年，长期使用更划算。",
+          "AI_FAQ_ANSWER_3": "可以在同一账号下升级到更高档套餐，差价按剩余周期折算。具体折算比例与生效时间以订阅变更页面的说明为准。",
+          "AI_FAQ_ANSWER_4": "常见系统都有对应客户端，如 Windows、macOS、Android、iOS。下载后按客户端文档导入订阅链接即可，不同系统界面略有差异，操作逻辑基本一致。",
+          "AI_FAQ_ANSWER_5": "旗舰版与团队版面向流媒体和游戏场景做了线路优化，旗舰版含 IPLC 专线游戏加速，团队版提供 VIP 高带宽节点并支持企业定制路由。基础版适合日常浏览。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制、续费与线路差异。",
+          "AI_FAQ_QUESTION_1": "三个套餐的流量和设备数量有什么区别？",
+          "AI_FAQ_QUESTION_2": "套餐的计费周期和年付价格是怎样的？",
+          "AI_FAQ_QUESTION_3": "购买后可以更换或升级套餐吗？",
+          "AI_FAQ_QUESTION_4": "客户端在哪里下载，配置复杂吗？",
+          "AI_FAQ_QUESTION_5": "旗舰版和团队版适合哪些使用场景？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "qcpin.cn",
+    "host": "qcpin.cn"
+  },
+  "file_hashes": {
+    "index.html": "7eb53b41af54228b8ca51b30531f593d034d93b754dc1201dd4f91d2e8b6deae",
+    "sitemap.xml": "ccbdf601a358acc6be8efe2a4d13184b43fac99b48bc5d1aac07ed1dc4f62128",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "31f30d5d8a0c809d10c21451840fc2898c41672bb3b389321f5849b34d35c21a",
+    "robots.txt": "cb893693903dd2a8547b58851313c92d2b8d5b84b6a94f4bb61fbfb99923db23",
+    "08d530f6a85901f79e7bf8c65d5d17f4.txt": "067d238f9fb8a2a1ea3559d0114ab722a8b2ebc96b391026b9b4d96f7cfd3e63"
+  },
+  "revision": "ca7f63b5f36428e9986a941cfa93e3e323bbd4e78bc2a7c4da307d1b0dbd237a"
+}
